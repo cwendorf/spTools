@@ -15,5 +15,5 @@ Users of `statpsych` may need additional analyses, vector-based inputs, or more 
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use `spTools` in conjunction with `statpsych`.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use `spTools` in conjunction with `statpsych`.
