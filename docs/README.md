@@ -6,21 +6,12 @@
 
 `spTools` is a small collection of functions that add to the array of tools in Doug Bonett's `statpsych` package. Some functions provide calculations not present in `statpsych`, whereas other functions offer vector input versions of `statpsych` functions. Still other functions further standardize `statpsych` output.
 
-### Installation
+### Usage
 
-This package is not currently available on CRAN. It can be installed directly from GitHub:
+This package includes the following documentation:
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("cwendorf/spTools")
-library(spTools)
-```
-
-If you prefer not to install the package, you can load the current functions directly:
-
-```r
-source("https://raw.githubusercontent.com/cwendorf/spTools/main/source-spTools.R")
-```
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use `spTools` in conjunction with `statpsych`.
 
 ### Citation
 
